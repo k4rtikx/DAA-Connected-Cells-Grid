@@ -1,0 +1,33 @@
+Problem Statement: 
+Consider a matrix where each cell contains either 0 or 1. Any cell containing 1 is called a filled cell.
+ Two cells are said to be connected if they are adjacent horizontally, vertically, or diagonally.
+Example:
+XXX
+XYX
+XXX
+In this example, all cells marked X are connected to the cell marked Y.
+If one or more filled cells are connected, they form a region. Each cell in a region is connected to zero or more cells in the region but may not necessarily be directly connected to every other cell in that region.
+Given an N × M matrix, determine the size of the largest region of connected filled cells.
+Note that there may be multiple regions in the matrix.
+For example, consider the following matrix:
+110
+100
+001
+There are two regions in the matrix:
+•	The region in the top-left contains 3 cells
+•	The region in the bottom-right contains 1 cell
+The task is to find and print the size of the largest region.
+
+
+Sample Input
+STDIN                    Function
+-----                    --------
+4                         n = 4
+4                         m = 4
+1 1 0 0                  grid = [[1, 1, 1, 0], [0, 1, 1, 0], [0, 0, 1, 0], [1, 0, 0, 0]]
+0 1 1 0
+0 0 1 0
+1 0 0 0
+
+Sample Output
+5
