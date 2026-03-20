@@ -1,5 +1,5 @@
 # DAA-Connected-Cells-Grid
-# Connected Cells in a Grid
+# Topic = Connected Cells in a Grid
 Design and Analysis of Algorithms (DAA) Programming Assignment.
 
 ## Student Information
